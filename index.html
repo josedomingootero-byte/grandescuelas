@@ -1,0 +1,184 @@
+
+<style>
+    .seccion-escuelas {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background-color: #f8fafc;
+        padding: 30px;
+        border-radius: 15px;
+    }
+    .rueda-contenedor {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        flex-wrap: wrap;
+        margin-bottom: 40px;
+    }
+    /* Estilo Tarjeta Flip */
+    .flip-card {
+        background-color: transparent;
+        width: 220px;
+        height: 280px;
+        perspective: 1000px;
+    }
+    .flip-card-inner {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        transition: transform 0.6s;
+        transform-style: preserve-3d;
+        cursor: pointer;
+    }
+    .flip-card:hover .flip-card-inner { transform: rotateY(180deg); }
+    .flip-card-front, .flip-card-back {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        -webkit-backface-visibility: hidden;
+        backface-visibility: hidden;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+    .flip-card-front { background-color: #2D1B69; color: white; border: 2px solid #7C3AED; }
+    .flip-card-back { background-color: #f1f5f9; color: #333; transform: rotateY(180deg); border: 2px solid #2D1B69; }
+    
+    .flip-card-front h3 { margin: 10px 0 5px; font-size: 1.1em; color: #fbbf24; }
+    .flip-card-back h4 { color: #2D1B69; font-size: 0.9em; margin-bottom: 5px; }
+    .flip-card-back ul { text-align: left; font-size: 0.8em; padding-left: 15px; }
+
+    /* Tabla Comparativa */
+    .tabla-escuelas {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        font-size: 0.85em;
+    }
+    .tabla-escuelas th { background-color: #1b5e20; color: white; padding: 12px; }
+    .tabla-escuelas td { border: 1px solid #ddd; padding: 10px; vertical-align: top; }
+</style>
+
+<div class="seccion-escuelas">
+    <h2 style="text-align:center; color:#2D1B69;">🎡 Las Grandes Escuelas Administrativas</h2>
+    <p style="text-align:center;"><em>Pasa el mouse sobre cada autor para descubrir sus aportes.</em></p>
+
+    <div class="rueda-contenedor">
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <span>⚙️</span>
+                    <h3>Frederick Taylor</h3>
+                    <p>Adm. Científica<br>(1911)</p>
+                </div>
+                <div class="flip-card-back">
+                    <h4>Aportes Clave:</h4>
+                    <ul>
+                        <li>Estudio de tiempos y movimientos.</li>
+                        <li>Selección científica del personal.</li>
+                        <li>Incentivos salariales.</li>
+                        <li>Énfasis en las tareas.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <span>🏛️</span>
+                    <h3>Henri Fayol</h3>
+                    <p>Teoría Clásica<br>(1916)</p>
+                </div>
+                <div class="flip-card-back">
+                    <h4>Aportes Clave:</h4>
+                    <ul>
+                        <li>Proceso administrativo (PODC).</li>
+                        <li>14 principios de administración.</li>
+                        <li>Funciones básicas de la empresa.</li>
+                        <li>Énfasis en la estructura.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <span>👥</span>
+                    <h3>Elton Mayo</h3>
+                    <p>Relaciones Humanas<br>(1932)</p>
+                </div>
+                <div class="flip-card-back">
+                    <h4>Aportes Clave:</h4>
+                    <ul>
+                        <li>Experimento de Hawthorne.</li>
+                        <li>Organización informal.</li>
+                        <li>Importancia del factor psicológico.</li>
+                        <li>Liderazgo y comunicación.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="flip-card">
+            <div class="flip-card-inner">
+                <div class="flip-card-front">
+                    <span>📜</span>
+                    <h3>Max Weber</h3>
+                    <p>Burocracia<br>(1947)</p>
+                </div>
+                <div class="flip-card-back">
+                    <h4>Aportes Clave:</h4>
+                    <ul>
+                        <li>Carácter legal de las normas.</li>
+                        <li>Impersonalidad en las relaciones.</li>
+                        <li>Jerarquía de autoridad clara.</li>
+                        <li>Profesionalización y mérito.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h3>Cuadro Comparativo: Escuelas de la Administración</h3>
+    <table class="tabla-escuelas">
+        <thead>
+            <tr>
+                <th>Escuela</th>
+                <th>Énfasis</th>
+                <th>Concepto de Organización</th>
+                <th>Relevancia Pública</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Científica</strong></td>
+                <td>En las tareas</td>
+                <td>Sistema de máquinas y procesos</td>
+                <td>Eficiencia operativa en trámites.</td>
+            </tr>
+            <tr>
+                <td><strong>Clásica</strong></td>
+                <td>En la estructura</td>
+                <td>Estructura formal jerárquica</td>
+                <td>División de ministerios y secretarías.</td>
+            </tr>
+            <tr>
+                <td><strong>Relaciones Humanas</strong></td>
+                <td>En las personas</td>
+                <td>Sistema social y grupos informales</td>
+                <td>Clima organizacional y servicio al ciudadano.</td>
+            </tr>
+            <tr>
+                <td><strong>Burocracia</strong></td>
+                <td>En la racionalidad</td>
+                <td>Sistema cerrado de normas legales</td>
+                <td>Carrera administrativa y meritocracia.</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
